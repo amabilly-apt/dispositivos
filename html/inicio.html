@@ -7,12 +7,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
     <style>
         body{
             background: linear-gradient( to left,rgb(0, 0, 0) 0%, rgba(71, 121, 9, 1) 35%, rgba(136, 255, 0, 1) 100%);
             font-family: "Outfit", sans-serif;
             margin: 0;
-            
+            color: #FFF;
             
         }
         header{
@@ -31,19 +32,114 @@
             color: #FFF;
             text-decoration: none;
         }
+
+        /* From Uiverse.io by EmmaxPlay */ 
+
+        .container-card{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+.card {
+ width: 400px;
+ height: 350px;
+ background-color: #011522;
+ border-radius: 8px;
+ z-index: 1;
+ 
+}
+
+.tools {
+ display: flex;
+ align-items: center;
+ padding: 10px;
+}
+
+.circle {
+ padding: 0 4px;
+}
+
+.box {
+ display: inline-block;
+ align-items: center;
+ width: 10px;
+ height: 10px;
+ padding: 1px;
+ border-radius: 50%;
+}
+
+.red {
+ background-color: #ff605c;
+}
+
+.yellow {
+ background-color: #ffbd44;
+}
+
+.green {
+ background-color: #00ca4e;
+}
+
+.card__content{
+    margin: 20px;
+
+}
+
+.img-cont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.img{
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+
+
     </style>
 </head>
 <body>
     <header>
         <h2>Integração de Sensores e Dispositivos para Automação</h2>
-
         <nav>
             <a href="./contator.html">Contator</a>
-            <a href="./rele.html">Relé</a>
-            
+           
+           
         </nav>
+
+
+        
     </header>
 
+    <div class="container-card">
+        <div class="card">
+            <div class="tools">
+              <div class="circle">
     
+                <span class="red box"></span>
+              </div>
+              <div class="circle">
+                <span class="yellow box"></span>
+              </div>
+              <div class="circle">
+                <span class="green box"></span>
+              </div>
+            </div>
+            <div class="card__content">
+                <p>Sendo uma das principais tecnologias estimuladas pela Indústria 4.0 e pela Internet das Coisas (IoT), a integração de sensores industriais permite a comunicação entre dispositivos para monitoramento e controle de processos em tempo real, revolucionando a forma como as indústrias operam e otimizam suas produções.</p>
+                <p>Utilizando sensores conectados a redes industriais e à IoT, as empresas podem capturar dados como temperatura, pressão e vibração, entre outras variáveis, para o funcionamento adequado de equipamentos e máquinas no meio industrial.</p>
+            </div>
+          </div>
+    </div>
+ <div class="img-cont">
+    <img src="../img/maquinas-em-funcionamento-em-uma-industria-automobilistica-um-exemplo-de-industria.jpg" alt="" class="img">
+</div>
+
+
 </body>
 </html>
